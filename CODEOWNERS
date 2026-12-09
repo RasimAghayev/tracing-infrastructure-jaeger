@@ -1,0 +1,41 @@
+# CODEOWNERS
+
+# Global owners
+* @RasimAghayev
+
+# Jaeger
+jaeger/ @RasimAghayev
+
+# OpenTelemetry
+opentelemetry/ @RasimAghayev
+
+# Storage
+storage/ @RasimAghayev
+
+# Sampling
+sampling/ @RasimAghayev
+
+# Kubernetes
+kubernetes/ @RasimAghayev
+
+# Helm
+helm/ @RasimAghayev
+
+# Docker Compose
+docker-compose/ @RasimAghayev
+
+# Dashboards
+dashboards/ @RasimAghayev
+
+# Documentation
+README.md @RasimAghayev
+CHANGELOG.md @RasimAghayev
+CONTRIBUTING.md @RasimAghayev
+docs/ @RasimAghayev
+
+# CI/CD
+.github/workflows/ @RasimAghayev
+.gitlab-ci.yml @RasimAghayev
+
+# Security
+SECURITY.md @RasimAghayev
